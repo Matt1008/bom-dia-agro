@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T21:45:58.678Z",
+ "atualizado_em": "2026-12-02T06:16:49.335Z",
  "origem": "real",
  "fontes": [
   "CEPEA/ESALQ-USP",
@@ -75,8 +75,8 @@
   },
   "algodao": {
    "mt": {
-    "preco": 144.9097,
-    "data": "2026-11-30",
+    "preco": 145.9547,
+    "data": "2026-12-01",
     "praca": "Indicador CEPEA/ESALQ — Brasil",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -93,8 +93,8 @@
   },
   "suino": {
    "mt": {
-    "preco": 8,
-    "data": "2026-11-30",
+    "preco": 7.93,
+    "data": "2026-12-01",
     "praca": "Carcaça especial — CEPEA",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -102,15 +102,15 @@
   },
   "frango": {
    "mt": {
-    "preco": 8.32,
-    "data": "2026-11-30",
+    "preco": 8.31,
+    "data": "2026-12-01",
     "praca": "Frango resfriado — CEPEA",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
    },
    "pa": {
-    "preco": 8.32,
-    "data": "2026-11-30",
+    "preco": 8.31,
+    "data": "2026-12-01",
     "praca": "Frango resfriado — CEPEA",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -118,8 +118,8 @@
   },
   "cafe-conilon": {
    "pa": {
-    "preco": 875.94,
-    "data": "2026-11-30",
+    "preco": 874.27,
+    "data": "2026-12-01",
     "praca": "Robusta — Indicador CEPEA/ESALQ",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
