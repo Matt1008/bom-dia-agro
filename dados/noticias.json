@@ -1,12 +1,96 @@
 {
- "atualizado_em": "2026-12-08T07:19:42.413Z",
+ "atualizado_em": "2026-12-08T20:59:48.708Z",
  "noticias": [
   {
-   "titulo": "Embrapa valida produção de bioinsumos on-farm na bananicultura",
-   "link": "https://www.canalrural.com.br/agricultura/embrapa-valida-producao-de-bioinsumos-on-farm-na-bananicultura/",
+   "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "Imagem de armazenamento de grãos. Confederação Nacional da Agricultura (CNA). O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda (IR) no país. A projeção é da Confe",
+   "data": "2026-12-08T20:55:42.000Z"
+  },
+  {
+   "titulo": "PEC do ajuste fiscal entra em discussão com líderes no Senado",
+   "link": "https://www.canalrural.com.br/economia/pec-do-ajuste-fiscal-entra-em-discussao-com-lideres-no-senado/",
    "fonte": "Canal Rural",
-   "resumo": "Protocolo com Trichoderma asperellum foi validado em escala comercial e contribuiu para o controle da murcha de Fusarium; pesquisa registrou aumento de 26% na produtividade em uma propriedade O post Embrapa valida produção de bioinsumos on-farm na bananicultur",
-   "data": "2026-12-08T06:35:00.000Z"
+   "resumo": "Davi Alcolumbre afirmou que vai definir um cronograma para a proposta, enquanto o pacote inclui contenção de gastos e aumento de arrecadação O post PEC do ajuste fiscal entra em discussão com líderes no Senado apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T20:42:56.000Z"
+  },
+  {
+   "titulo": "Petróleo sobe com tensão no Oriente Médio e alta nas importações da China",
+   "link": "https://www.canalrural.com.br/economia/petroleo-sobe-com-tensao-no-oriente-medio-e-alta-nas-importacoes-da-china/",
+   "fonte": "Canal Rural",
+   "resumo": "Recuperação da demanda chinesa deu suporte às cotações, enquanto a recomposição dos estoques globais limitou o avanço. O post Petróleo sobe com tensão no Oriente Médio e alta nas importações da China apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T20:37:26.000Z"
+  },
+  {
+   "titulo": "FPA articula reação no Congresso contra pacote fiscal do governo",
+   "link": "https://www.canalrural.com.br/politica/fpa-articula-reacao-no-congresso-contra-pacote-fiscal-do-governo/",
+   "fonte": "Canal Rural",
+   "resumo": "Bancada ruralista critica cobrança de IOF sobre LCAs, mudança no IR da atividade rural e fim da compensação cruzada de créditos tributários. O post FPA articula reação no Congresso contra pacote fiscal do governo apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T20:09:41.000Z"
+  },
+  {
+   "titulo": "Congresso dos EUA fecha acordo para nova lei agrícola de cinco anos",
+   "link": "https://www.canalrural.com.br/politica/congresso-dos-eua-fecha-acordo-para-nova-lei-agricola-de-cinco-anos/",
+   "fonte": "Canal Rural",
+   "resumo": "Proposta atualiza programas de renda, conservação, exportações, sanidade e apoio ao produtor, com vigência até 2031. O post Congresso dos EUA fecha acordo para nova lei agrícola de cinco anos apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T20:08:05.000Z"
+  },
+  {
+   "titulo": "MDA lança curso sobre clima na agricultura familiar e apresenta SIATER 2.0",
+   "link": "https://www.canalrural.com.br/politica/mda-lanca-curso-sobre-clima-na-agricultura-familiar-e-apresenta-siater-2-0/",
+   "fonte": "Canal Rural",
+   "resumo": "Abertura da Semana do Extensionista Rural, em Brasília, reuniu ações de formação, cadastro de profissionais e projetos voltados à assistência técnica no campo. O post MDA lança curso sobre clima na agricultura familiar e apresenta SIATER 2.0 apareceu primeiro ",
+   "data": "2026-12-08T20:04:27.000Z"
+  },
+  {
+   "titulo": "Tempestade com ventania de até 100 km/h deve atingir grandes áreas de 4 estados",
+   "link": "https://www.canalrural.com.br/previsao-do-tempo/tempestade-com-ventania-de-ate-100-km-h-deve-atingir-grandes-areas-de-4-estados/",
+   "fonte": "Canal Rural",
+   "resumo": "Chuva com volume de 50 mm a 100 mm com queda de granizo é prevista para regiões do Sul e do Centro-Oeste entre quarta e quinta O post Tempestade com ventania de até 100 km/h deve atingir grandes áreas de 4 estados apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T19:47:13.000Z"
+  },
+  {
+   "titulo": "Decreto institui política nacional de fomento à borracha natural brasileira",
+   "link": "https://www.canalrural.com.br/politica/decreto-institui-politica-nacional-de-fomento-a-borracha-natural-brasileira/",
+   "fonte": "Canal Rural",
+   "resumo": "Medida publicada nesta terça-feira (8) prevê a criação do plano Borracha+Verde para orientar o desenvolvimento da cadeia produtiva. O post Decreto institui política nacional de fomento à borracha natural brasileira apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T19:32:12.000Z"
+  },
+  {
+   "titulo": "Faep critica cobrança de IOF sobre LCAs e IR sobre renda rural",
+   "link": "https://www.canalrural.com.br/economia/faep-critica-cobranca-de-iof-sobre-lcas-e-ir-sobre-renda-rural/",
+   "fonte": "Canal Rural",
+   "resumo": "Entidade do Paraná reagiu ao pacote de ajuste fiscal do governo federal, que prevê taxação de novas emissões de títulos do agro e mudança no cálculo do imposto para pessoas físicas. O post Faep critica cobrança de IOF sobre LCAs e IR sobre renda rural apareceu",
+   "data": "2026-12-08T19:27:42.000Z"
+  },
+  {
+   "titulo": "Brasil recebe feira internacional de chocolate de olho em mercado de US$ 100 bilhões",
+   "link": "https://www.canalrural.com.br/diversos/brasil-recebe-feira-internacional-de-chocolate-de-olho-em-mercado-de-us-100-bilhoes/",
+   "fonte": "Canal Rural",
+   "resumo": "Salon du Chocolat estreia seu formato completo na América Latina, em Salvador, com entrada gratuita e expectativa de receber 60 mil visitantes O post Brasil recebe feira internacional de chocolate de olho em mercado de US$ 100 bilhões apareceu primeiro em Cana",
+   "data": "2026-12-08T19:12:41.000Z"
+  },
+  {
+   "titulo": "Superfície de água no Brasil cai 4,6% em outubro, aponta MapBiomas",
+   "link": "https://www.canalrural.com.br/diversos/superficie-de-agua-no-brasil-cai-46-em-outubro-aponta-mapbiomas/",
+   "fonte": "Canal Rural",
+   "resumo": "Medição nacional ficou abaixo da média histórica entre janeiro e outubro de 2026, com recuo puxado por Amazônia e Pantanal. O post Superfície de água no Brasil cai 4,6% em outubro, aponta MapBiomas apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T19:03:39.000Z"
+  },
+  {
+   "titulo": "Decisão da UE sobre liberação de frango e mel do Brasil fica para quarta-feira, diz associação",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "UE adia para quarta-feira reunião sobre liberação de frango e mel do Brasil. Reprodução/TV Globo O comitê técnico da União Europeia que discutiria nesta terça-feira (8) a liberação das exportações brasileiras de frango e mel adiou a reunião para quarta-feira (",
+   "data": "2026-12-08T14:36:02.000Z"
+  },
+  {
+   "titulo": "ENTREVISTA: UE adota 'tratamento discriminatório' contra o Brasil e usa pauta ambiental como protecionismo, diz secretário",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/entrevista-ue-adota-tratamento-discriminatorio-contra-o-brasil-e-usa-pauta-ambiental-como-protecionismo-diz-secretario.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "Secretário de Comércio e Relações Internacionais do Ministério da Agricultura e Pecuária (Mapa), Augusto Billi. Reprodução/Redes sociais Duas decisões da União Europeia neste mês vão impactar as exportações brasileiras para o bloco. A partir desta terça-feira ",
+   "data": "2026-12-08T08:00:01.000Z"
   },
   {
    "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
@@ -14,69 +98,6 @@
    "fonte": "G1 Agro",
    "resumo": "Economista analisa pacote fiscal anunciado pelo governo O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta segunda-feira (7/12) um novo pacote de ações para equilibrar as contas públicas, com um conjunto de cortes de gastos e elevação da rec",
    "data": "2026-12-08T03:00:00.000Z"
-  },
-  {
-   "titulo": "Bahia deve ter máximas de até 38 °C em cinco municípios até segunda-feira (14)",
-   "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-38-c-em-cinco-municipios-ate-segunda-feira-14/",
-   "fonte": "Canal Rural",
-   "resumo": "Previsão da Climatempo aponta calor persistente entre quinta-feira (10) e segunda-feira (14), com desvios de até 6,7 °C acima da normal climatológica. O post Bahia deve ter máximas de até 38 °C em cinco municípios até segunda-feira (14) apareceu primeiro em Ca",
-   "data": "2026-12-08T02:21:20.000Z"
-  },
-  {
-   "titulo": "Chuva deve passar de 100 mm em cidades do Rio Grande do Sul até segunda-feira (14)",
-   "link": "https://www.canalrural.com.br/previsao-do-tempo/rs/chuva-deve-passar-de-100-mm-em-cidades-do-rio-grande-do-sul-ate-segunda-feira-14/",
-   "fonte": "Canal Rural",
-   "resumo": "Previsão abrange oito municípios gaúchos entre sexta-feira (11) e segunda-feira (14), com os maiores acumulados em Cruz Alta e São Borja. O post Chuva deve passar de 100 mm em cidades do Rio Grande do Sul até segunda-feira (14) apareceu primeiro em Canal Rural",
-   "data": "2026-12-08T02:20:10.000Z"
-  },
-  {
-   "titulo": "Espaço Censos da Confest/Confege 2026 destaca plano do Censo Agropecuário de 2027",
-   "link": "https://www.canalrural.com.br/agricultura/espaco-censos-da-confest-confege-2026-destaca-plano-do-censo-agropecuario-de-2027/",
-   "fonte": "Canal Rural",
-   "resumo": "Programação em Natal inclui mesa sobre planejamento, cronograma, coleta em campo e divulgação de resultados do 12º Censo Agropecuário, Florestal e Aquícola. O post Espaço Censos da Confest/Confege 2026 destaca plano do Censo Agropecuário de 2027 apareceu prime",
-   "data": "2026-12-07T23:09:09.000Z"
-  },
-  {
-   "titulo": "Mapa e ABDI renovam acordo para inovação e transformação digital no campo",
-   "link": "https://www.canalrural.com.br/politica/mapa-e-abdi-renovam-acordo-para-inovacao-e-transformacao-digital-no-campo/",
-   "fonte": "Canal Rural",
-   "resumo": "Parceria foi prorrogada por 24 meses e reúne ações voltadas à conectividade rural, mecanização, bioinsumos, fertilizantes e bioeconomia. O post Mapa e ABDI renovam acordo para inovação e transformação digital no campo apareceu primeiro em Canal Rural .",
-   "data": "2026-12-07T22:58:50.000Z"
-  },
-  {
-   "titulo": "Semana inicia com reajustes positivos para a arroba do boi gordo",
-   "link": "https://www.canalrural.com.br/pecuaria/semana-inicia-com-reajustes-positivos-para-a-arroba-do-boi-gordo/",
-   "fonte": "Canal Rural",
-   "resumo": "Frigoríficos de menor porte ainda operam com escalas menos confortáveis e precisam ir ao mercado para garantir as boiadas O post Semana inicia com reajustes positivos para a arroba do boi gordo apareceu primeiro em Canal Rural .",
-   "data": "2026-12-07T22:52:05.000Z"
-  },
-  {
-   "titulo": "Citi corta projeção do PIB do Brasil para 0,8% em 2027",
-   "link": "https://www.canalrural.com.br/economia/citi-corta-projecao-do-pib-do-brasil-para-08-em-2027/",
-   "fonte": "Canal Rural",
-   "resumo": "Banco também reduziu a estimativa para 2026 e associou a revisão à perda de força da atividade, à safra agrícola e ao crédito mais apertado. O post Citi corta projeção do PIB do Brasil para 0,8% em 2027 apareceu primeiro em Canal Rural .",
-   "data": "2026-12-07T22:37:50.000Z"
-  },
-  {
-   "titulo": "Imea eleva projeção de demanda por soja em MT; estimativa de exportações impulsiona o ajuste",
-   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/imea-eleva-projecao-de-demanda-por-soja-em-mt-estimativa-de-exportacoes-impulsiona-o-ajuste/",
-   "fonte": "Canal Rural",
-   "resumo": "Estimativa para a safra 26/27 subiu em relação a novembro, mas volume ainda deve ser 3,13% menor que o registrado no ciclo anterior O post Imea eleva projeção de demanda por soja em MT; estimativa de exportações impulsiona o ajuste apareceu primeiro em Canal R",
-   "data": "2026-12-07T22:32:11.000Z"
-  },
-  {
-   "titulo": "Trabuco defende ajustes contínuos e prevê dívida mais barata",
-   "link": "https://www.canalrural.com.br/economia/trabuco-defende-ajustes-continuos-e-preve-divida-mais-barata/",
-   "fonte": "Canal Rural",
-   "resumo": "Futuro ministro da Fazenda diz que pacote fiscal não é \"bala de prata\" O post Trabuco defende ajustes contínuos e prevê dívida mais barata apareceu primeiro em Canal Rural .",
-   "data": "2026-12-07T22:05:07.000Z"
-  },
-  {
-   "titulo": "Comitiva do Encontro do Agro visita pesquisas da Embrapa Semiárido em Petrolina",
-   "link": "https://www.canalrural.com.br/agricultura/comitiva-do-encontro-do-agro-visita-pesquisas-da-embrapa-semiarido-em-petrolina/",
-   "fonte": "Canal Rural",
-   "resumo": "Agenda reuniu adidos agrícolas e representantes da ApexBrasil em demonstrações sobre fruticultura, solo e tecnologias voltadas ao Semiárido. O post Comitiva do Encontro do Agro visita pesquisas da Embrapa Semiárido em Petrolina apareceu primeiro em Canal Rural",
-   "data": "2026-12-07T21:57:45.000Z"
   },
   {
    "titulo": "Brasil exporta mais frango em 11 meses do que em todo 2025; veja os maiores compradores",
@@ -154,27 +175,6 @@
    "fonte": "G1 Agro",
    "resumo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional. Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rús",
    "data": "2026-12-02T11:58:01.000Z"
-  },
-  {
-   "titulo": "Setor de carnes do Mercosul rebate Macron após fala sobre 'carne dopada' e defende produção brasileira",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/01/carne-dopada-macron-setor.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Governo e exportadores brasileiros rebatem fala de Macron sobre carne 'dopada' Entidades que representam produtores rurais e frigoríficos de Brasil, Argentina, Paraguai e Uruguai se uniram para defender a produção de carne do Mercosul após as declarações do pr",
-   "data": "2026-12-01T18:37:14.000Z"
-  },
-  {
-   "titulo": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Imagem de farelo de soja. United Soybean Board O farelo de soja da Argentina está sendo vendido por um preço mais caro que o do Brasil, e quem está puxando essa diferença são os compradores europeus. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Nos úl",
-   "data": "2026-11-30T14:54:58.000Z"
-  },
-  {
-   "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Imagem de um lombo suíno na brasa Reprodução/TV Morena O consumo de carne suína no Brasil deve crescer 7% este ano, em relação a 2025, e atingir o recorde de 4,5 milhões de toneladas. O volume equivale a 21,3 quilos por habitante, maior nível da série históric",
-   "data": "2026-11-30T14:13:21.000Z"
   }
  ]
 }
