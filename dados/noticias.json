@@ -1,82 +1,89 @@
 {
- "atualizado_em": "2026-12-08T20:59:48.708Z",
+ "atualizado_em": "2026-12-09T06:15:26.391Z",
  "noticias": [
+  {
+   "titulo": "Vaca com leite vazando: entenda o que acontece",
+   "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/09/vaca-com-leite-vazando-entenda-o-que-acontece.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "Vaca com leite vazando: entenda o que acontece Já viu teta de vaca vazar? O produtor rural Ozeas Ferreira contou ao Globo Rural que um animal do seu rebanho passa por isso por muito tempo após a ordenha. Segundo a veterinária Maira Zanela, da Empresa Brasileir",
+   "data": "2026-12-09T06:00:17.000Z"
+  },
+  {
+   "titulo": "Onda de calor deve levar máximas de até 38 °C a cinco municípios da Bahia",
+   "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/onda-de-calor-deve-levar-maximas-de-ate-38-c-a-cinco-municipios-da-bahia/",
+   "fonte": "Canal Rural",
+   "resumo": "Previsão entre sexta-feira (11) e terça-feira (15) indica temperaturas máximas elevadas por três dias seguidos e até 6,7 °C acima da normal climatológica. O post Onda de calor deve levar máximas de até 38 °C a cinco municípios da Bahia apareceu primeiro em Can",
+   "data": "2026-12-09T02:39:26.000Z"
+  },
+  {
+   "titulo": "MME renova concessão da Enel Rio até 2056",
+   "link": "https://www.canalrural.com.br/politica/mme-renova-concessao-da-enel-rio-ate-2056/",
+   "fonte": "Canal Rural",
+   "resumo": "Contrato de distribuição de energia elétrica foi prorrogado por 30 anos e prevê investimento de R$ 5,94 bilhões até 2030. O post MME renova concessão da Enel Rio até 2056 apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T00:08:42.000Z"
+  },
+  {
+   "titulo": "Arroba do boi registra preços mais baixos após início de semana em alta",
+   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-registra-precos-mais-baixos-apos-inicio-de-semana-em-alta/",
+   "fonte": "Canal Rural",
+   "resumo": "Escala de abate mais confortável e proximidade do início da escala de trabalho 5x2 na indústria refletem nas cotações, diz analista O post Arroba do boi registra preços mais baixos após início de semana em alta apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T23:02:48.000Z"
+  },
+  {
+   "titulo": "Urgência de projeto do ajuste fiscal avança na Câmara",
+   "link": "https://www.canalrural.com.br/politica/urgencia-de-projeto-do-ajuste-fiscal-avanca-na-camara/",
+   "fonte": "Canal Rural",
+   "resumo": "Texto do pacote fiscal poderá ser votado diretamente no plenário e inclui mudança na tributação mínima sobre rendimentos da atividade rural. O post Urgência de projeto do ajuste fiscal avança na Câmara apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T22:57:59.000Z"
+  },
+  {
+   "titulo": "Rogério Marinho critica ajuste fiscal e rejeita taxação de LCAs",
+   "link": "https://www.canalrural.com.br/politica/rogerio-marinho-critica-ajuste-fiscal-e-rejeita-taxacao-de-lcas/",
+   "fonte": "Canal Rural",
+   "resumo": "Líder da oposição no Senado disse que medidas elevam a arrecadação e anunciou apresentação de emendas aos textos do governo O post Rogério Marinho critica ajuste fiscal e rejeita taxação de LCAs apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T22:53:36.000Z"
+  },
+  {
+   "titulo": "Anunciada a data que homenageará os 300 anos da marca Cafés do Brasil",
+   "link": "https://www.canalrural.com.br/agricultura/anunciada-a-data-que-homenageara-os-300-anos-da-marca-cafes-do-brasil/",
+   "fonte": "Canal Rural",
+   "resumo": "Evento em Brasília também marcará a Cerimônia Comemorativa dos 40 anos do Funcafé e do CDPC O post Anunciada a data que homenageará os 300 anos da marca Cafés do Brasil apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T22:35:07.000Z"
+  },
+  {
+   "titulo": "Projeto que cria repositório público de normas infralegais avança na Câmara",
+   "link": "https://www.canalrural.com.br/politica/projeto-que-cria-repositorio-publico-de-normas-infralegais-avanca-na-camara/",
+   "fonte": "Canal Rural",
+   "resumo": "Texto aprovado na CCJC prevê plataforma on-line para reunir portarias, resoluções e instruções normativas com atualização automática. O post Projeto que cria repositório público de normas infralegais avança na Câmara apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T22:22:46.000Z"
+  },
+  {
+   "titulo": "Portal Único de Comércio Exterior avança com promessa de reduzir tempo e custo nas operações",
+   "link": "https://www.canalrural.com.br/economia/portal-unico-de-comercio-exterior-avanca-com-promessa-de-reduzir-tempo-e-custo-nas-operacoes/",
+   "fonte": "Canal Rural",
+   "resumo": "Plataforma reúne documentos e controles em ambiente digital e tem participação do Mapa na integração da fiscalização agropecuária. O post Portal Único de Comércio Exterior avança com promessa de reduzir tempo e custo nas operações apareceu primeiro em Canal Ru",
+   "data": "2026-12-08T22:16:07.000Z"
+  },
+  {
+   "titulo": "Mapa e Embratur articulam ações para os 300 anos do café no Brasil",
+   "link": "https://www.canalrural.com.br/agricultura/mapa-e-embratur-articulam-acoes-para-os-300-anos-do-cafe-no-brasil/",
+   "fonte": "Canal Rural",
+   "resumo": "Parceria discutida nesta terça-feira (08/12) prevê promoção internacional do produto, presença em feiras e valorização do turismo em regiões produtoras até 2027. O post Mapa e Embratur articulam ações para os 300 anos do café no Brasil apareceu primeiro em Can",
+   "data": "2026-12-08T21:55:31.000Z"
+  },
+  {
+   "titulo": "Yara defende descarbonização com retorno financeiro ao produtor",
+   "link": "https://www.canalrural.com.br/agricultura/yara-defende-descarbonizacao-com-retorno-financeiro-ao-produtor/",
+   "fonte": "Canal Rural",
+   "resumo": "Empresa afirma que a adoção de insumos de menor emissão depende de modelos de negócio com divisão de custos ao longo da cadeia de alimentos. O post Yara defende descarbonização com retorno financeiro ao produtor apareceu primeiro em Canal Rural .",
+   "data": "2026-12-08T21:19:01.000Z"
+  },
   {
    "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
    "fonte": "G1 Agro",
-   "resumo": "Imagem de armazenamento de grãos. Confederação Nacional da Agricultura (CNA). O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda (IR) no país. A projeção é da Confe",
+   "resumo": "MIlho pronto para colheita. Wenderson Araujo/Trilux/CNA O novo pacote fiscal apresentado pelo governo federal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram Imposto de Renda (IR) no país. A projeção é da Confederação da Agricultura",
    "data": "2026-12-08T20:55:42.000Z"
-  },
-  {
-   "titulo": "PEC do ajuste fiscal entra em discussão com líderes no Senado",
-   "link": "https://www.canalrural.com.br/economia/pec-do-ajuste-fiscal-entra-em-discussao-com-lideres-no-senado/",
-   "fonte": "Canal Rural",
-   "resumo": "Davi Alcolumbre afirmou que vai definir um cronograma para a proposta, enquanto o pacote inclui contenção de gastos e aumento de arrecadação O post PEC do ajuste fiscal entra em discussão com líderes no Senado apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T20:42:56.000Z"
-  },
-  {
-   "titulo": "Petróleo sobe com tensão no Oriente Médio e alta nas importações da China",
-   "link": "https://www.canalrural.com.br/economia/petroleo-sobe-com-tensao-no-oriente-medio-e-alta-nas-importacoes-da-china/",
-   "fonte": "Canal Rural",
-   "resumo": "Recuperação da demanda chinesa deu suporte às cotações, enquanto a recomposição dos estoques globais limitou o avanço. O post Petróleo sobe com tensão no Oriente Médio e alta nas importações da China apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T20:37:26.000Z"
-  },
-  {
-   "titulo": "FPA articula reação no Congresso contra pacote fiscal do governo",
-   "link": "https://www.canalrural.com.br/politica/fpa-articula-reacao-no-congresso-contra-pacote-fiscal-do-governo/",
-   "fonte": "Canal Rural",
-   "resumo": "Bancada ruralista critica cobrança de IOF sobre LCAs, mudança no IR da atividade rural e fim da compensação cruzada de créditos tributários. O post FPA articula reação no Congresso contra pacote fiscal do governo apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T20:09:41.000Z"
-  },
-  {
-   "titulo": "Congresso dos EUA fecha acordo para nova lei agrícola de cinco anos",
-   "link": "https://www.canalrural.com.br/politica/congresso-dos-eua-fecha-acordo-para-nova-lei-agricola-de-cinco-anos/",
-   "fonte": "Canal Rural",
-   "resumo": "Proposta atualiza programas de renda, conservação, exportações, sanidade e apoio ao produtor, com vigência até 2031. O post Congresso dos EUA fecha acordo para nova lei agrícola de cinco anos apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T20:08:05.000Z"
-  },
-  {
-   "titulo": "MDA lança curso sobre clima na agricultura familiar e apresenta SIATER 2.0",
-   "link": "https://www.canalrural.com.br/politica/mda-lanca-curso-sobre-clima-na-agricultura-familiar-e-apresenta-siater-2-0/",
-   "fonte": "Canal Rural",
-   "resumo": "Abertura da Semana do Extensionista Rural, em Brasília, reuniu ações de formação, cadastro de profissionais e projetos voltados à assistência técnica no campo. O post MDA lança curso sobre clima na agricultura familiar e apresenta SIATER 2.0 apareceu primeiro ",
-   "data": "2026-12-08T20:04:27.000Z"
-  },
-  {
-   "titulo": "Tempestade com ventania de até 100 km/h deve atingir grandes áreas de 4 estados",
-   "link": "https://www.canalrural.com.br/previsao-do-tempo/tempestade-com-ventania-de-ate-100-km-h-deve-atingir-grandes-areas-de-4-estados/",
-   "fonte": "Canal Rural",
-   "resumo": "Chuva com volume de 50 mm a 100 mm com queda de granizo é prevista para regiões do Sul e do Centro-Oeste entre quarta e quinta O post Tempestade com ventania de até 100 km/h deve atingir grandes áreas de 4 estados apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T19:47:13.000Z"
-  },
-  {
-   "titulo": "Decreto institui política nacional de fomento à borracha natural brasileira",
-   "link": "https://www.canalrural.com.br/politica/decreto-institui-politica-nacional-de-fomento-a-borracha-natural-brasileira/",
-   "fonte": "Canal Rural",
-   "resumo": "Medida publicada nesta terça-feira (8) prevê a criação do plano Borracha+Verde para orientar o desenvolvimento da cadeia produtiva. O post Decreto institui política nacional de fomento à borracha natural brasileira apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T19:32:12.000Z"
-  },
-  {
-   "titulo": "Faep critica cobrança de IOF sobre LCAs e IR sobre renda rural",
-   "link": "https://www.canalrural.com.br/economia/faep-critica-cobranca-de-iof-sobre-lcas-e-ir-sobre-renda-rural/",
-   "fonte": "Canal Rural",
-   "resumo": "Entidade do Paraná reagiu ao pacote de ajuste fiscal do governo federal, que prevê taxação de novas emissões de títulos do agro e mudança no cálculo do imposto para pessoas físicas. O post Faep critica cobrança de IOF sobre LCAs e IR sobre renda rural apareceu",
-   "data": "2026-12-08T19:27:42.000Z"
-  },
-  {
-   "titulo": "Brasil recebe feira internacional de chocolate de olho em mercado de US$ 100 bilhões",
-   "link": "https://www.canalrural.com.br/diversos/brasil-recebe-feira-internacional-de-chocolate-de-olho-em-mercado-de-us-100-bilhoes/",
-   "fonte": "Canal Rural",
-   "resumo": "Salon du Chocolat estreia seu formato completo na América Latina, em Salvador, com entrada gratuita e expectativa de receber 60 mil visitantes O post Brasil recebe feira internacional de chocolate de olho em mercado de US$ 100 bilhões apareceu primeiro em Cana",
-   "data": "2026-12-08T19:12:41.000Z"
-  },
-  {
-   "titulo": "Superfície de água no Brasil cai 4,6% em outubro, aponta MapBiomas",
-   "link": "https://www.canalrural.com.br/diversos/superficie-de-agua-no-brasil-cai-46-em-outubro-aponta-mapbiomas/",
-   "fonte": "Canal Rural",
-   "resumo": "Medição nacional ficou abaixo da média histórica entre janeiro e outubro de 2026, com recuo puxado por Amazônia e Pantanal. O post Superfície de água no Brasil cai 4,6% em outubro, aponta MapBiomas apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T19:03:39.000Z"
   },
   {
    "titulo": "Decisão da UE sobre liberação de frango e mel do Brasil fica para quarta-feira, diz associação",
@@ -168,13 +175,6 @@
    "fonte": "G1 Agro",
    "resumo": "Comerciantes são obrigados a comprar frango de empresas ligadas a facções. Fantástico O governo brasileiro informou que a Arábia Saudita abriu uma investigação antidumping sobre as importações de carne de frango congelada do Brasil, da França, da Rússia e da U",
    "data": "2026-12-02T22:42:48.000Z"
-  },
-  {
-   "titulo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional. Ministério da Agricultura A Arábia Saudita abriu uma investigação antidumping contra as importações de frango congelado do Brasil, da França, da Rús",
-   "data": "2026-12-02T11:58:01.000Z"
   }
  ]
 }
