@@ -1,82 +1,103 @@
 {
- "atualizado_em": "2026-12-09T06:15:26.391Z",
+ "atualizado_em": "2026-12-09T23:46:08.452Z",
  "noticias": [
+  {
+   "titulo": "Projeto que regulamenta identificação de similares aos lácteos avança no Senado",
+   "link": "https://www.canalrural.com.br/politica/projeto-que-regulamenta-identificacao-de-similares-aos-lacteos-avanca-no-senado/",
+   "fonte": "Canal Rural",
+   "resumo": "Texto aprovado na Comissão de Agricultura reserva denominações como leite e queijo a produtos de origem animal e estabelece regras para rotulagem de alternativas vegetais. O post Projeto que regulamenta identificação de similares aos lácteos avança no Senado a",
+   "data": "2026-12-09T23:29:46.000Z"
+  },
+  {
+   "titulo": "Milho da Bahia entra na lista de bônus do PGPAF em dezembro",
+   "link": "https://www.canalrural.com.br/politica/milho-da-bahia-entra-na-lista-de-bonus-do-pgpaf-em-dezembro/",
+   "fonte": "Canal Rural",
+   "resumo": "Desconto nas parcelas do Pronaf para o cereal será de 1,09%; laranja, manga e banana concentram os maiores percentuais de bonificação no mês. O post Milho da Bahia entra na lista de bônus do PGPAF em dezembro apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T23:07:53.000Z"
+  },
+  {
+   "titulo": "Preço da arroba do boi gordo tem dia de queda generalizada",
+   "link": "https://www.canalrural.com.br/pecuaria/preco-da-arroba-do-boi-gordo-tem-dia-de-queda-generalizada/",
+   "fonte": "Canal Rural",
+   "resumo": "Avanço das escalas de abate e redução da necessidade de animais com início da escala de trabalho 5x2 justificam baixa, diz analista de Safras & Mercado O post Preço da arroba do boi gordo tem dia de queda generalizada apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T23:05:58.000Z"
+  },
+  {
+   "titulo": "FecomercioSP apoia manutenção da Selic em 13,75% e cobra volta dos cortes",
+   "link": "https://www.canalrural.com.br/economia/fecomerciosp-apoia-manutencao-da-selic-em-1375-e-cobra-volta-dos-cortes/",
+   "fonte": "Canal Rural",
+   "resumo": "Entidade avalia decisão do Copom como adequada, mas afirma que a redução dos juros depende de compromisso fiscal crível. O post FecomercioSP apoia manutenção da Selic em 13,75% e cobra volta dos cortes apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T22:52:03.000Z"
+  },
+  {
+   "titulo": "Copom mantém assimetria altista no balanço de riscos para a inflação",
+   "link": "https://www.canalrural.com.br/economia/copom-mantem-assimetria-altista-no-balanco-de-riscos-para-a-inflacao/",
+   "fonte": "Canal Rural",
+   "resumo": "Comitê reiterou que os riscos seguem mais elevados que o usual e decidiu manter a Selic em 13,75% pela segunda reunião seguida. O post Copom mantém assimetria altista no balanço de riscos para a inflação apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T22:42:11.000Z"
+  },
+  {
+   "titulo": "Copom mantém taxa Selic em 13,75% ao ano e reforça cautela com a inflação",
+   "link": "https://www.canalrural.com.br/economia/copom-mantem-taxa-selic-em-1375-ao-ano-e-reforca-cautela-com-a-inflacao/",
+   "fonte": "Canal Rural",
+   "resumo": "Banco Central destaca a alta dos preços, o cenário externo adverso e a desaceleração da economia brasileira para justificar medida O post Copom mantém taxa Selic em 13,75% ao ano e reforça cautela com a inflação apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T22:41:30.000Z"
+  },
+  {
+   "titulo": "Copom mantém Selic em 13,75% e cita conflitos no Oriente Médio",
+   "link": "https://www.canalrural.com.br/economia/copom-mantem-selic-em-1375-e-cita-conflitos-no-oriente-medio/",
+   "fonte": "Canal Rural",
+   "resumo": "Banco Central avalia que o ambiente externo segue adverso, com pressão sobre petróleo, derivados e maior volatilidade de ativos e commodities. O post Copom mantém Selic em 13,75% e cita conflitos no Oriente Médio apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T22:37:43.000Z"
+  },
+  {
+   "titulo": "Funcafé completa 40 anos e reforça papel no financiamento da cafeicultura",
+   "link": "https://www.canalrural.com.br/agricultura/funcafe-completa-40-anos-e-reforca-papel-no-financiamento-da-cafeicultura/",
+   "fonte": "Canal Rural",
+   "resumo": "Cerimônia em Brasília também marcou os 30 anos do CDPC e abriu as comemorações pelos 300 anos da cafeicultura brasileira, previstos para 2027. O post Funcafé completa 40 anos e reforça papel no financiamento da cafeicultura apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T22:27:48.000Z"
+  },
+  {
+   "titulo": "Operação mira esquema de adulteração de farelo de soja em cinco estados",
+   "link": "https://www.canalrural.com.br/agricultura/soja/operacao-mira-esquema-de-adulteracao-de-farelo-de-soja-em-cinco-estados/",
+   "fonte": "Canal Rural",
+   "resumo": "A Polícia Civil cumpriu 15 mandados de busca e apreensão e dois de prisão preventiva contra um grupo suspeito de adulterar cargas, falsificar notas fiscais e oferecer propina para liberar produtos O post Operação mira esquema de adulteração de farelo de soja e",
+   "data": "2026-12-09T22:17:21.000Z"
+  },
+  {
+   "titulo": "Copom mantém Selic em 13,75% ao ano por unanimidade",
+   "link": "https://www.canalrural.com.br/economia/copom-mantem-selic-em-1375-ao-ano-por-unanimidade/",
+   "fonte": "Canal Rural",
+   "resumo": "Decisão desta quarta-feira (9) ficou em linha com a expectativa do mercado e repetiu o resultado da reunião anterior. O post Copom mantém Selic em 13,75% ao ano por unanimidade apareceu primeiro em Canal Rural .",
+   "data": "2026-12-09T22:12:16.000Z"
+  },
+  {
+   "titulo": "Brasil critica decisão da UE de manter restrições ao frango e ao mel, e avalia retaliação",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/brasil-reage-a-decisao-da-ue-de-manter-restricao-a-carne-de-frango-e-ao-mel-brasileiros-e-ameaca-tomar-medidas.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "UE não chega a acordo sobre retomada das exportações de frango do Brasil; tema vai a comitê em 2027 O governo brasileiro criticou nesta quarta-feira (9) a manutenção das restrições da União Europeia às exportações brasileiras de carne de aves e mel. Os países ",
+   "data": "2026-12-09T21:52:37.000Z"
+  },
+  {
+   "titulo": "JBS e National Beef são alvo de investigação nos Estados Unidos, diz jornal",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "Fachada da empresa JBS em Goiás Wildes Barbosa/O Popular O Departamento de Agricultura dos Estados Unidos (USDA) iniciou uma nova investigação sobre os frigoríficos JBS e National Beef, controlado pela brasileira MBRF, segundo informações divulgadas pelo jorna",
+   "data": "2026-12-09T20:47:59.000Z"
+  },
+  {
+   "titulo": "UE não chega a acordo sobre retomada das exportações de frango do Brasil; tema vai a comitê em 2027",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/ue-nao-aprova-proposta-de-reabilitar-frango-do-brasil-decisao-vai-a-comite-em-2027.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "UE não chega a acordo sobre retomada das exportações de frango do Brasil; tema vai a comitê em 2027 Os países da União Europeia não chegaram a um acordo sobre a proposta da Comissão Europeia de reincluir o Brasil na lista de países autorizados a exportar carne",
+   "data": "2026-12-09T11:54:41.000Z"
+  },
   {
    "titulo": "Vaca com leite vazando: entenda o que acontece",
    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/09/vaca-com-leite-vazando-entenda-o-que-acontece.ghtml",
    "fonte": "G1 Agro",
    "resumo": "Vaca com leite vazando: entenda o que acontece Já viu teta de vaca vazar? O produtor rural Ozeas Ferreira contou ao Globo Rural que um animal do seu rebanho passa por isso por muito tempo após a ordenha. Segundo a veterinária Maira Zanela, da Empresa Brasileir",
    "data": "2026-12-09T06:00:17.000Z"
-  },
-  {
-   "titulo": "Onda de calor deve levar máximas de até 38 °C a cinco municípios da Bahia",
-   "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/onda-de-calor-deve-levar-maximas-de-ate-38-c-a-cinco-municipios-da-bahia/",
-   "fonte": "Canal Rural",
-   "resumo": "Previsão entre sexta-feira (11) e terça-feira (15) indica temperaturas máximas elevadas por três dias seguidos e até 6,7 °C acima da normal climatológica. O post Onda de calor deve levar máximas de até 38 °C a cinco municípios da Bahia apareceu primeiro em Can",
-   "data": "2026-12-09T02:39:26.000Z"
-  },
-  {
-   "titulo": "MME renova concessão da Enel Rio até 2056",
-   "link": "https://www.canalrural.com.br/politica/mme-renova-concessao-da-enel-rio-ate-2056/",
-   "fonte": "Canal Rural",
-   "resumo": "Contrato de distribuição de energia elétrica foi prorrogado por 30 anos e prevê investimento de R$ 5,94 bilhões até 2030. O post MME renova concessão da Enel Rio até 2056 apareceu primeiro em Canal Rural .",
-   "data": "2026-12-09T00:08:42.000Z"
-  },
-  {
-   "titulo": "Arroba do boi registra preços mais baixos após início de semana em alta",
-   "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-registra-precos-mais-baixos-apos-inicio-de-semana-em-alta/",
-   "fonte": "Canal Rural",
-   "resumo": "Escala de abate mais confortável e proximidade do início da escala de trabalho 5x2 na indústria refletem nas cotações, diz analista O post Arroba do boi registra preços mais baixos após início de semana em alta apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T23:02:48.000Z"
-  },
-  {
-   "titulo": "Urgência de projeto do ajuste fiscal avança na Câmara",
-   "link": "https://www.canalrural.com.br/politica/urgencia-de-projeto-do-ajuste-fiscal-avanca-na-camara/",
-   "fonte": "Canal Rural",
-   "resumo": "Texto do pacote fiscal poderá ser votado diretamente no plenário e inclui mudança na tributação mínima sobre rendimentos da atividade rural. O post Urgência de projeto do ajuste fiscal avança na Câmara apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T22:57:59.000Z"
-  },
-  {
-   "titulo": "Rogério Marinho critica ajuste fiscal e rejeita taxação de LCAs",
-   "link": "https://www.canalrural.com.br/politica/rogerio-marinho-critica-ajuste-fiscal-e-rejeita-taxacao-de-lcas/",
-   "fonte": "Canal Rural",
-   "resumo": "Líder da oposição no Senado disse que medidas elevam a arrecadação e anunciou apresentação de emendas aos textos do governo O post Rogério Marinho critica ajuste fiscal e rejeita taxação de LCAs apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T22:53:36.000Z"
-  },
-  {
-   "titulo": "Anunciada a data que homenageará os 300 anos da marca Cafés do Brasil",
-   "link": "https://www.canalrural.com.br/agricultura/anunciada-a-data-que-homenageara-os-300-anos-da-marca-cafes-do-brasil/",
-   "fonte": "Canal Rural",
-   "resumo": "Evento em Brasília também marcará a Cerimônia Comemorativa dos 40 anos do Funcafé e do CDPC O post Anunciada a data que homenageará os 300 anos da marca Cafés do Brasil apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T22:35:07.000Z"
-  },
-  {
-   "titulo": "Projeto que cria repositório público de normas infralegais avança na Câmara",
-   "link": "https://www.canalrural.com.br/politica/projeto-que-cria-repositorio-publico-de-normas-infralegais-avanca-na-camara/",
-   "fonte": "Canal Rural",
-   "resumo": "Texto aprovado na CCJC prevê plataforma on-line para reunir portarias, resoluções e instruções normativas com atualização automática. O post Projeto que cria repositório público de normas infralegais avança na Câmara apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T22:22:46.000Z"
-  },
-  {
-   "titulo": "Portal Único de Comércio Exterior avança com promessa de reduzir tempo e custo nas operações",
-   "link": "https://www.canalrural.com.br/economia/portal-unico-de-comercio-exterior-avanca-com-promessa-de-reduzir-tempo-e-custo-nas-operacoes/",
-   "fonte": "Canal Rural",
-   "resumo": "Plataforma reúne documentos e controles em ambiente digital e tem participação do Mapa na integração da fiscalização agropecuária. O post Portal Único de Comércio Exterior avança com promessa de reduzir tempo e custo nas operações apareceu primeiro em Canal Ru",
-   "data": "2026-12-08T22:16:07.000Z"
-  },
-  {
-   "titulo": "Mapa e Embratur articulam ações para os 300 anos do café no Brasil",
-   "link": "https://www.canalrural.com.br/agricultura/mapa-e-embratur-articulam-acoes-para-os-300-anos-do-cafe-no-brasil/",
-   "fonte": "Canal Rural",
-   "resumo": "Parceria discutida nesta terça-feira (08/12) prevê promoção internacional do produto, presença em feiras e valorização do turismo em regiões produtoras até 2027. O post Mapa e Embratur articulam ações para os 300 anos do café no Brasil apareceu primeiro em Can",
-   "data": "2026-12-08T21:55:31.000Z"
-  },
-  {
-   "titulo": "Yara defende descarbonização com retorno financeiro ao produtor",
-   "link": "https://www.canalrural.com.br/agricultura/yara-defende-descarbonizacao-com-retorno-financeiro-ao-produtor/",
-   "fonte": "Canal Rural",
-   "resumo": "Empresa afirma que a adoção de insumos de menor emissão depende de modelos de negócio com divisão de custos ao longo da cadeia de alimentos. O post Yara defende descarbonização com retorno financeiro ao produtor apareceu primeiro em Canal Rural .",
-   "data": "2026-12-08T21:19:01.000Z"
   },
   {
    "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
@@ -154,27 +175,6 @@
    "fonte": "G1 Agro",
    "resumo": "Cultivo da cana-de-açúcar no interior de São Paulo Claudia Assencio/g1 Com demanda aquecida e oferta limitada, devido às chuvas nas regiões produtoras, as cotações dos etanóis anidro e hidratado tiveram altas no mercado paulista em novembro de 2026. Os preços ",
    "data": "2026-12-04T10:37:39.000Z"
-  },
-  {
-   "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Imagem ilustrativa de carne bovina. Wenderson Araujo/CNA O Brasil está com menos gado disponível para o abate. No terceiro trimestre, o volume de animais abatidos foi o menor em quase dois anos, segundo dados do Instituto Brasileiro de Geografia e Estatística ",
-   "data": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "México limita importação de carnes com tarifa zero e frango brasileiro pode ter taxa de até 75%",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "México cria cota de importação de frango sem tarifa e reduz limite para carnes bovina e suína JK Sloan O governo do México vai restringir em 2027 a entrada de carnes importadas sem a cobrança de tarifas. Segundo o governo mexicano, o objetivo é conter a alta d",
-   "data": "2026-12-03T11:19:06.000Z"
-  },
-  {
-   "titulo": "Investigação da Arábia Saudita sobre frango brasileiro não restringe importações, diz governo",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/investigacao-da-arabia-saudita-sobre-frango-brasileiro-nao-restringe-importacoes-diz-governo.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Comerciantes são obrigados a comprar frango de empresas ligadas a facções. Fantástico O governo brasileiro informou que a Arábia Saudita abriu uma investigação antidumping sobre as importações de carne de frango congelada do Brasil, da França, da Rússia e da U",
-   "data": "2026-12-02T22:42:48.000Z"
   }
  ]
 }
