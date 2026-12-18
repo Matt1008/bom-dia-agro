@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T23:58:36.865Z",
+ "atualizado_em": "2026-12-18T23:58:10.437Z",
  "origem": "real",
  "fontes": [
   "CEPEA/ESALQ-USP",
@@ -34,8 +34,8 @@
     "variacao_fonte": 0.54
    },
    "pa": {
-    "preco": 394.2,
-    "data": "2026-12-17",
+    "preco": 393.55,
+    "data": "2026-12-18",
     "praca": "Indicador CEPEA/B3 — Brasil",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -43,15 +43,15 @@
   },
   "soja": {
    "mt": {
-    "preco": 163.17,
-    "data": "2026-12-17",
+    "preco": 165.59,
+    "data": "2026-12-18",
     "praca": "Soja Paranaguá (porto) — CEPEA",
     "escopo": "porto",
     "fonte": "CEPEA/ESALQ-USP"
    },
    "pa": {
-    "preco": 163.17,
-    "data": "2026-12-17",
+    "preco": 165.59,
+    "data": "2026-12-18",
     "praca": "Soja Paranaguá (porto) — CEPEA",
     "escopo": "porto",
     "fonte": "CEPEA/ESALQ-USP"
@@ -59,15 +59,15 @@
   },
   "milho": {
    "mt": {
-    "preco": 65.93,
-    "data": "2026-12-17",
+    "preco": 65.73,
+    "data": "2026-12-18",
     "praca": "Indicador CEPEA/B3 — Campinas/SP",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
    },
    "pa": {
-    "preco": 65.93,
-    "data": "2026-12-17",
+    "preco": 65.73,
+    "data": "2026-12-18",
     "praca": "Indicador CEPEA/B3 — Campinas/SP",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -75,8 +75,8 @@
   },
   "algodao": {
    "mt": {
-    "preco": 152.671,
-    "data": "2026-12-17",
+    "preco": 152.4627,
+    "data": "2026-12-18",
     "praca": "Indicador CEPEA/ESALQ — Brasil",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -84,8 +84,8 @@
   },
   "bezerro": {
    "mt": {
-    "preco": 3694.64,
-    "data": "2026-12-17",
+    "preco": 3689.29,
+    "data": "2026-12-18",
     "praca": "Mato Grosso do Sul — CEPEA",
     "escopo": "vizinho",
     "fonte": "CEPEA/ESALQ-USP"
@@ -93,8 +93,8 @@
   },
   "suino": {
    "mt": {
-    "preco": 8.27,
-    "data": "2026-12-17",
+    "preco": 8.35,
+    "data": "2026-12-18",
     "praca": "Carcaça especial — CEPEA",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -102,15 +102,15 @@
   },
   "frango": {
    "mt": {
-    "preco": 8.23,
-    "data": "2026-12-17",
+    "preco": 8.2,
+    "data": "2026-12-18",
     "praca": "Frango resfriado — CEPEA",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
    },
    "pa": {
-    "preco": 8.23,
-    "data": "2026-12-17",
+    "preco": 8.2,
+    "data": "2026-12-18",
     "praca": "Frango resfriado — CEPEA",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
@@ -118,8 +118,8 @@
   },
   "cafe-conilon": {
    "pa": {
-    "preco": 812.38,
-    "data": "2026-12-17",
+    "preco": 824.26,
+    "data": "2026-12-18",
     "praca": "Robusta — Indicador CEPEA/ESALQ",
     "escopo": "nacional",
     "fonte": "CEPEA/ESALQ-USP"
