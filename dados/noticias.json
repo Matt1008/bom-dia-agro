@@ -1,75 +1,82 @@
 {
- "atualizado_em": "2026-12-21T18:21:18.148Z",
+ "atualizado_em": "2026-12-22T02:56:02.153Z",
  "noticias": [
   {
-   "titulo": "Mapa destina R$ 7,56 milhões para pavimentar estrada rural em Gaspar",
-   "link": "https://www.canalrural.com.br/politica/mapa-destina-r-756-milhoes-para-pavimentar-estrada-rural-em-gaspar/",
-   "fonte": "Canal Rural",
-   "resumo": "Recursos do Proner serão aplicados nos trechos 2 e 3 da Rua Itália, no bairro Alto Gasparinho, com contrapartida da prefeitura. O post Mapa destina R$ 7,56 milhões para pavimentar estrada rural em Gaspar apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T18:15:16.000Z"
+   "titulo": "Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml",
+   "fonte": "G1 Agro",
+   "resumo": "UE oficializa veto à carne do Brasil a partir de setembro O presidente do Senado, Davi Alcolumbre (União-AP), defendeu nesta segunda-feira (21) que o Brasil adote medidas contra a União Europeia (UE) em resposta às restrições impostas pelo bloco às exportações",
+   "data": "2026-12-21T23:47:33.000Z"
   },
   {
-   "titulo": "Paraná reúne 61% dos casos de ferrugem asiática da soja no Brasil",
-   "link": "https://www.canalrural.com.br/agricultura/parana-reune-61-dos-casos-de-ferrugem-asiatica-da-soja-no-brasil/",
+   "titulo": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
+   "link": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/",
    "fonte": "Canal Rural",
-   "resumo": "Estado soma 108 dos 177 focos registrados no país até a primeira quinzena de dezembro, com avanço favorecido pelo excesso de chuvas O post Paraná reúne 61% dos casos de ferrugem asiática da soja no Brasil apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T18:11:28.000Z"
+   "resumo": "Ferramenta contribui para a verificação da rastreabilidade, fator demandado pelo novo regulamento europeu que entra em vigor em 30 de dezembro O post Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE apareceu primeiro em C",
+   "data": "2026-12-21T22:54:19.000Z"
   },
   {
-   "titulo": "‘Não é possível continuar entregando leite sem previsibilidade’, defende Gadolando",
-   "link": "https://www.canalrural.com.br/pecuaria/leite/nao-e-possivel-continuar-entregando-leite-sem-previsibilidade-defende-entidade/",
+   "titulo": "Óleo no litoral do Nordeste recua e segue sem registro de novas manchas no mar",
+   "link": "https://www.canalrural.com.br/politica/oleo-no-litoral-do-nordeste-recua-e-segue-sem-registro-de-novas-manchas-no-mar/",
    "fonte": "Canal Rural",
-   "resumo": "Com remuneração pressionada e custos elevados, entidade propõe acordos de três a quatro meses para dar previsibilidade ao produtor rural O post ‘Não é possível continuar entregando leite sem previsibilidade’, defende Gadolando apareceu primeiro em Canal Rural ",
-   "data": "2026-12-21T18:11:06.000Z"
+   "resumo": "Monitoramento em Paraíba, Pernambuco e Rio Grande do Norte encontrou apenas pequenos fragmentos na areia; ministérios discutem riscos ao consumo de pescado O post Óleo no litoral do Nordeste recua e segue sem registro de novas manchas no mar apareceu primeiro ",
+   "data": "2026-12-21T21:53:01.000Z"
+  },
+  {
+   "titulo": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
+   "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-fecha-em-forte-alta-em-chicago-com-suporte-do-clima-no-brasil-e-da-demanda-norte-americana/",
+   "fonte": "Canal Rural",
+   "resumo": "Contratos futuros avançaram quase 2% na Bolsa de Chicago nesta segunda-feira (21), impulsionados por preocupações climáticas no Brasil e pela demanda norte-americana O post Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-",
+   "data": "2026-12-21T21:52:09.000Z"
+  },
+  {
+   "titulo": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
+   "link": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/",
+   "fonte": "Canal Rural",
+   "resumo": "Dados da Secex também trazem os números de embarques das proteínas suína e de aves O post Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio apareceu primeiro em Canal Rural .",
+   "data": "2026-12-21T21:50:15.000Z"
+  },
+  {
+   "titulo": "Juros futuros fecham estáveis em sessão de liquidez reduzida",
+   "link": "https://www.canalrural.com.br/economia/juros-futuros-fecham-estaveis-em-sessao-de-liquidez-reduzida/",
+   "fonte": "Canal Rural",
+   "resumo": "DIs apagaram a alta no fim do pregão, em movimento alinhado à virada do câmbio e apesar da pressão dos Treasuries e da piora das projeções de inflação O post Juros futuros fecham estáveis em sessão de liquidez reduzida apareceu primeiro em Canal Rural .",
+   "data": "2026-12-21T21:38:13.000Z"
+  },
+  {
+   "titulo": "Portaria define diretrizes para seguros em concessões de aeroportos, portos e hidrovias",
+   "link": "https://www.canalrural.com.br/politica/portaria-define-diretrizes-para-seguros-em-concessoes-de-aeroportos-portos-e-hidrovias/",
+   "fonte": "Canal Rural",
+   "resumo": "Medida do Ministério de Portos e Aeroportos orienta a análise de riscos dos projetos e a oferta de coberturas pelo mercado segurador. O post Portaria define diretrizes para seguros em concessões de aeroportos, portos e hidrovias apareceu primeiro em Canal Rura",
+   "data": "2026-12-21T21:01:57.000Z"
+  },
+  {
+   "titulo": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
+   "link": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/",
+   "fonte": "Canal Rural",
+   "resumo": "Mercado reagiu à decisão do Senado norte-americano de elevar, ao longo de todo o ano, a mistura de 15% do biocombustível à gasolina O post Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol apareceu primeiro em Canal Rural .",
+   "data": "2026-12-21T20:39:00.000Z"
+  },
+  {
+   "titulo": "ANP abre consulta pública sobre acordo para entidade administradora do mercado de gás",
+   "link": "https://www.canalrural.com.br/economia/anp-abre-consulta-publica-sobre-acordo-para-entidade-administradora-do-mercado-de-gas/",
+   "fonte": "Canal Rural",
+   "resumo": "Minuta trata da habilitação provisória do agente previsto na Lei do Gás para operar mercado organizado de gás natural e biometano O post ANP abre consulta pública sobre acordo para entidade administradora do mercado de gás apareceu primeiro em Canal Rural .",
+   "data": "2026-12-21T20:27:34.000Z"
+  },
+  {
+   "titulo": "Ecoforte amplia em R$ 8,8 milhões apoio a redes de agroecologia e produção orgânica",
+   "link": "https://www.canalrural.com.br/agricultura/ecoforte-amplia-em-r-88-milhoes-apoio-a-redes-de-agroecologia-e-producao-organica/",
+   "fonte": "Canal Rural",
+   "resumo": "Aporte do BNDES e da Fundação Banco do Brasil vai apoiar mais quatro redes e estruturar 52 unidades de referência em cinco estados. O post Ecoforte amplia em R$ 8,8 milhões apoio a redes de agroecologia e produção orgânica apareceu primeiro em Canal Rural .",
+   "data": "2026-12-21T20:25:45.000Z"
   },
   {
    "titulo": "ANP abre consulta pública sobre fim da formulação de gasolina e diesel",
-   "link": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-fim-da-formulacao-de-gasolina-e-diesel/",
+   "link": "https://www.canalrural.com.br/politica/anp-abre-consulta-publica-sobre-fim-da-formulacao-de-gasolina-e-diesel-2/",
    "fonte": "Canal Rural",
-   "resumo": "Diretoria aprovou revisão da Resolução ANP nº 852/2021 com proposta de exclusão permanente da atividade O post ANP abre consulta pública sobre fim da formulação de gasolina e diesel apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T17:53:46.000Z"
-  },
-  {
-   "titulo": "Verão começa sob influência do El Niño com calor acima de 40°C e alerta para chuva forte",
-   "link": "https://www.canalrural.com.br/previsao-do-tempo/verao-comeca-sob-influencia-do-el-nino-com-calor-acima-de-40c-e-alerta-para-chuva-forte/",
-   "fonte": "Canal Rural",
-   "resumo": "Segundo o meteorologista do Canal Rural, Arthur Müller, as temperaturas devem permanecer elevadas nas próximas semanas O post Verão começa sob influência do El Niño com calor acima de 40°C e alerta para chuva forte apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T17:50:52.000Z"
-  },
-  {
-   "titulo": "STF homologa acordo e adia início da reforma tributária para 1º de março de 2027",
-   "link": "https://www.canalrural.com.br/economia/stf-homologa-acordo-e-adia-inicio-da-reforma-tributaria-para-1o-de-marco-de-2027/",
-   "fonte": "Canal Rural",
-   "resumo": "Decisão mantém por dois meses o regime tributário atual e fixa caráter excepcional e improrrogável para a postergação. O post STF homologa acordo e adia início da reforma tributária para 1º de março de 2027 apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T17:46:34.000Z"
-  },
-  {
-   "titulo": "Adiamento de IBS e CBS pode evitar pressão sobre o caixa do produtor, diz consultoria tributária",
-   "link": "https://www.canalrural.com.br/agricultura/adiamento-de-ibs-e-cbs-pode-evitar-pressao-sobre-o-caixa-do-produtor-diz-consultoria-tributaria/",
-   "fonte": "Canal Rural",
-   "resumo": "Proposta busca adiar o recolhimento dos tributos em operações com produtos agropecuários in natura O post Adiamento de IBS e CBS pode evitar pressão sobre o caixa do produtor, diz consultoria tributária apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T17:16:38.000Z"
-  },
-  {
-   "titulo": "Top 10 Riders reúne elite do hipismo brasileiro e consagra Guilherme Foroni",
-   "link": "https://www.canalrural.com.br/feiras-e-eventos/top-10-riders-reune-elite-do-hipismo-brasileiro-e-consagra-guilherme-foroni/",
-   "fonte": "Canal Rural",
-   "resumo": "Cavaleiro garantiu o título do Troféu Breton com o único percurso sem faltas nas duas voltas da competição, realizada em Itatiba (SP) O post Top 10 Riders reúne elite do hipismo brasileiro e consagra Guilherme Foroni apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T17:05:00.000Z"
-  },
-  {
-   "titulo": "Milho: por que os EUA podem mudar o rumo dos preços em 2027",
-   "link": "https://www.canalrural.com.br/agricultura/milho/milho-por-que-os-eua-podem-mudar-o-rumo-dos-precos-em-2027/",
-   "fonte": "Canal Rural",
-   "resumo": "Projeção da AgResource aponta queda dos estoques norte-americanos e redução da área plantada, fatores que podem dar sustentação ao mercado O post Milho: por que os EUA podem mudar o rumo dos preços em 2027 apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T16:56:27.000Z"
-  },
-  {
-   "titulo": "Inspeções de soja para exportação nos EUA caem 9,8% na semana",
-   "link": "https://www.canalrural.com.br/diversos/inspecoes-de-soja-para-exportacao-nos-eua-caem-98-na-semana/",
-   "fonte": "Canal Rural",
-   "resumo": "Relatório semanal do USDA também mostra recuo para o milho e avanço nas inspeções de trigo até 17 de dezembro. O post Inspeções de soja para exportação nos EUA caem 9,8% na semana apareceu primeiro em Canal Rural .",
-   "data": "2026-12-21T16:51:58.000Z"
+   "resumo": "Proposta da agência prevê excluir de forma permanente a atividade hoje suspensa cautelarmente O post ANP abre consulta pública sobre fim da formulação de gasolina e diesel apareceu primeiro em Canal Rural .",
+   "data": "2026-12-21T20:17:36.000Z"
   },
   {
    "titulo": "O tamanho do Brasil na geopolítica do agro - O Assunto #1870",
@@ -168,13 +175,6 @@
    "fonte": "G1 Agro",
    "resumo": "Wesley Batista Filho, futuro CEO da JBS. Divulgação/JBS A assembleia extraordinária de acionistas da JBS aprovou, nesta terça-feira (15), a nomeação de Wesley Batista Filho como administrador executivo da companhia. A indicação recebeu o apoio de 99,83% dos vo",
    "data": "2026-12-15T23:04:53.000Z"
-  },
-  {
-   "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml",
-   "fonte": "G1 Agro",
-   "resumo": "Imagem de drone do Porto de Santos (SP) Reuters As exportações do agronegócio brasileiro atingiram US$ 15,4 bilhões (R$ 88,84 bilhões) em novembro, no maior valor já registrado para o mês e uma alta de 16,3% em relação ao mesmo período de 2025. O resultado foi",
-   "data": "2026-12-15T14:48:00.000Z"
   }
  ]
 }
